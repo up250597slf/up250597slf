@@ -1,16 +1,17 @@
-## Hi there 👋
+# **¡Frida! ❤️🖤** #
+- ## ¡Hola! 😊 ##
+- - -
+> [!NOTE]
+> Estudio en la Universidad Politécnica de Aguascalientes (UPA).
+> *Tengo 18 años.*
+---
+> [!IMPORTANT]
+> Cumplo el 1 de noviembre de 2007.
+> *Estoy cursando la carrera de ingeniería Mecatrónica.*
+---
 
-<!--
-**up250597slf/up250597slf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
